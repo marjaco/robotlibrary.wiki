@@ -12,4 +12,4 @@ while r.get_dist() >20:
   pass
 r.emergency_stop()
 ``` 
-Documentation of classes: [Robot]
+[Documentation of the classes](https://github.com/marjaco/robotlibrary/wiki/Robot)
